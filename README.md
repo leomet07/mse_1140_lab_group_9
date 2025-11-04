@@ -19,3 +19,11 @@ source venv/bin/activate
 ```bash
 pip install -r requirements.txt
 ```
+
+## Run this lab
+
+To analyze all recorded data and generate all graphs, run the following:
+
+```bash
+python analysis.py
+```

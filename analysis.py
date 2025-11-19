@@ -30,7 +30,7 @@ colors = [
     "blue",
     "green",
     "orange",
-    "pink",
+    # "pink",
     "purple",
     "red",
     # "white_warm",
